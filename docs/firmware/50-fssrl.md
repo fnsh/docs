@@ -4,7 +4,7 @@ icon: lucide/infinity
 
 # Fastd Server Side Ratelimit
 
-The Fastd erver Side Ratelimit is a mechanism to apply traffic shaping on the VPN Link.
+The Fastd Server Side Ratelimit is a mechanism to apply traffic shaping on the VPN Link.
 
 We previously used the OpenWrt provided `sqm-scripts` package to apply ingress and egress
 shaping on the VPN link. This shaping however was performed in both directions on the node
